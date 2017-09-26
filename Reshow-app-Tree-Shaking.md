@@ -4,3 +4,6 @@ https://github.com/react-atomic/reshow/commit/28e4a9bec33b2f8eeb44f6b550ef4b13fa
 
 ## babel-preset-env
 https://github.com/babel/babel-preset-env#modules
+
+## Webpack
+https://webpack.js.org/guides/tree-shaking/
