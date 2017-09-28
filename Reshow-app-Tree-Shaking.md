@@ -7,3 +7,6 @@ https://github.com/babel/babel-preset-env#modules
 
 ## Webpack
 https://webpack.js.org/guides/tree-shaking/
+
+## Babel plugin
+https://github.com/Aladdin-ADD/babel-webpack-tree-shaking
