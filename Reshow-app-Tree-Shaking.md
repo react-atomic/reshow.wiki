@@ -9,4 +9,5 @@ https://github.com/babel/babel-preset-env#modules
 https://webpack.js.org/guides/tree-shaking/
 
 ## Babel plugin
-https://github.com/Aladdin-ADD/babel-webpack-tree-shaking
+   * https://github.com/Aladdin-ADD/babel-webpack-tree-shaking
+   * https://github.com/webpack-contrib/babel-minify-webpack-plugin
