@@ -13,3 +13,7 @@ https://github.com/react-atomic/react-atomic-organism/blob/master/packages/organ
 ## sinonjs
 * http://sinonjs.org/releases/
 * https://github.com/airbnb/enzyme/blob/master/docs/guides/mocha.md
+
+## karma
+* https://github.com/GoogleChrome/puppeteer
+* https://github.com/karma-runner/karma-chrome-launcher
