@@ -1,0 +1,1 @@
+# Explain how to call ReshowComponent static function (calculateState and getStores)
