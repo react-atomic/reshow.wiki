@@ -1,7 +1,7 @@
 # Explain how to call ReshowComponent static function (calculateState and getStores)
 
 In your class
-   * https://github.com/react-atomic/reshow/blob/master/ui/organisms/ReshowRealTimeComponent.jsx#L24-L29
+   * https://github.com/react-atomic/reshow/blob/master/ui/organisms/RealTimeReturn.jsx#L24-L29
 ```
         let superData;
         if (super.constructor.calculateState) {
