@@ -1,0 +1,2 @@
+## Disable
+?&disableCanonical=1
