@@ -23,6 +23,8 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 * Mocha with enzyme
    * https://github.com/airbnb/enzyme/blob/master/docs/guides/mocha.md
 
+## JS-Dom global
+* https://github.com/rstacruz/jsdom-global
 
 ## karma
 * https://github.com/GoogleChrome/puppeteer
