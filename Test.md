@@ -15,7 +15,14 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 
 ## sinonjs
 * http://sinonjs.org/releases/
-* https://github.com/airbnb/enzyme/blob/master/docs/guides/mocha.md
+
+
+## Mocha
+* Mocha hook
+   * https://mochajs.org/#hooks
+* Mocha with enzyme
+   * https://github.com/airbnb/enzyme/blob/master/docs/guides/mocha.md
+
 
 ## karma
 * https://github.com/GoogleChrome/puppeteer
