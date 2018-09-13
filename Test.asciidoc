@@ -19,6 +19,9 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 * http://sinonjs.org/releases/
 * https://www.npmjs.com/package/sinon
 
+== Chai
+* http://www.chaijs.com/api/bdd/
+
 == Mocha
 * Mocha hook
    * https://mochajs.org/#hooks
