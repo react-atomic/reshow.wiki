@@ -12,4 +12,6 @@ toc::[]
 
 == JS
 * React
-** https://react-atomic-ui.js.org/
+** https://react-atomic-ui.js.org
+* Standard
+** https://github.com/airbnb/javascript/tree/master/react
