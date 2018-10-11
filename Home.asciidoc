@@ -1,0 +1,9 @@
+:toc:
+:toc-placement!:
+toc::[]
+
+= Reshow Web
+
+== Web Standard forum
+* https://discourse.wicg.io/
+
