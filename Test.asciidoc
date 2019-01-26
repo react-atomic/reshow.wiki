@@ -37,6 +37,9 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 === JS-Dom custom url
 * https://github.com/react-atomic/react-atomic-organism/blob/master/packages/organism-react-ajax/tests/HandleNewUrlTest.js#L16-L17
 
+=== JS-Dom innterText
+* change to use textContent
+* https://github.com/jsdom/jsdom/issues/1245
 
 == karma
 * https://github.com/GoogleChrome/puppeteer
