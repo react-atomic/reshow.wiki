@@ -34,6 +34,10 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 == JS-Dom global
 * https://github.com/rstacruz/jsdom-global
 
+=== JS-Dom custom url
+* https://github.com/react-atomic/react-atomic-organism/blob/master/packages/organism-react-ajax/tests/HandleNewUrlTest.js#L16
+
+
 == karma
 * https://github.com/GoogleChrome/puppeteer
 * https://github.com/karma-runner/karma-chrome-launcher
