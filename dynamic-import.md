@@ -8,8 +8,5 @@ https://stackoverflow.com/questions/43674857/dynamic-import-in-webpack-2-not-wor
 ## Official documentation
    * https://webpack.js.org/guides/code-splitting/
 
-## Introduce by mandarin
-http://blog.leanote.com/post/zhangxiaoxu/6f9123092ce5
-
 ## Webpack magic comment
 https://medium.com/faceyspacey/how-to-use-webpacks-new-magic-comment-feature-with-react-universal-component-ssr-a38fd3e296a
