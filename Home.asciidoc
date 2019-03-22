@@ -6,4 +6,7 @@ toc::[]
 
 == Web Standard forum
 * https://discourse.wicg.io/
+* Auto Fill
+** https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#autofill
+** https://stackoverflow.com/questions/47775041/disable-autofill-in-chrome-63
 
