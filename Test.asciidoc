@@ -71,3 +71,6 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 
 === IE solution
 * https://medium.com/@aandryashin/selenium-on-windows-docker-revolution-f5a7eab205ad?fbclid=IwAR3C441beNKhdSUA01aQeGMrWBHod8Dnc6wZb_6bNXpaPpv9AJNOmE6LT1A
+
+=== wdio
+* https://github.com/blueimp/wdio
