@@ -61,6 +61,13 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 * change to use textContent
 * https://github.com/jsdom/jsdom/issues/1245
 
-== karma
+
+== End to End
+=== puppeteer
 * https://github.com/GoogleChrome/puppeteer
+
+=== karma
 * https://github.com/karma-runner/karma-chrome-launcher
+
+=== IE solution
+* https://medium.com/@aandryashin/selenium-on-windows-docker-revolution-f5a7eab205ad?fbclid=IwAR3C441beNKhdSUA01aQeGMrWBHod8Dnc6wZb_6bNXpaPpv9AJNOmE6LT1A
