@@ -2,6 +2,8 @@
 :toc-placement!:
 toc::[]
 
+== dynamic import sample
+
 == Code change
 https://github.com/react-atomic/reshow/commit/45f7011b5b070fddf931a8e90afef9a603752556
 
