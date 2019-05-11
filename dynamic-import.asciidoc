@@ -3,7 +3,7 @@
 toc::[]
 
 == dynamic import sample
-```
+```js
 import react, {PureComponent} from 'react';
 import 'es6-promise/auto'; // [RESHOW] Need keep if use "new Promise"
 import {getDefault} from 'get-object-value';
