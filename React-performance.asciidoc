@@ -3,3 +3,5 @@
 toc::[]
 
 == Prevent render
+   * JSX in attribute (Such as Children)
+   * inline function
