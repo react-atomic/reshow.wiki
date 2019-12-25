@@ -49,9 +49,17 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 === Mocha with enzyme
    * https://github.com/airbnb/enzyme/blob/master/docs/guides/mocha.md
 
-
 == JS-Dom global
 * https://github.com/rstacruz/jsdom-global
+```js
+import jsdom from 'jsdom-global'
+describe('Some Test', ()=>{
+let reset;
+beforeEach( () => {reset = jsdom(null, {runScripts: 'dangerously', resources: 'usable' }}))
+afterEach(() => {reset()});
+after( () => {jsdom()} )
+});
+```
 
 === JS-Dom custom url
 * https://bit.ly/2tQYMQn
