@@ -68,6 +68,7 @@ after( () => {uGlobal(); jsdom()} )
 === JS-Dom innterText
 * change to use textContent
 * https://github.com/jsdom/jsdom/issues/1245
+* https://github.com/truongsinh/Semantic-UI-React/commit/7cef260829b6d47af8e888b1bd18bdb1eda3130f
 
 === JS-Dom iframe
 ```js
