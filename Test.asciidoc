@@ -55,7 +55,7 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 * https://github.com/rstacruz/jsdom-global
 
 === JS-Dom custom url
-* https://github.com/react-atomic/react-atomic-organism/blob/master/packages/organism-react-ajax/src/__tests__/HandleNewUrlTest.js
+* https://bit.ly/2tQYMQn
 
 === JS-Dom innterText
 * change to use textContent
@@ -74,3 +74,6 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 
 === wdio
 * https://github.com/blueimp/wdio
+
+== travis
+https://github.com/react-atomic/reshow/wiki/travis
