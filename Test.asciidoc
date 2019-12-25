@@ -28,7 +28,7 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 == Mocha
 === Mocha hook
    * https://mochajs.org/#hooks
-```
+```js
   before(() => {
 
   });
@@ -55,11 +55,11 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 
 === JS-Dom custom url
 * https://bit.ly/2tQYMQn
-```
+```js
 import jsdom from 'jsdom-global'
 describe('Some Test', ()=>{
 let uGlobal;
-before( () => uGlobal = jsdom(null, {url: 'http://localhost'}))
+before( () => {uGlobal = jsdom(null, {url: 'http://localhost'}}))
 after( () => {uGlobal(); jsdom()} )
 });
 ```
@@ -67,6 +67,8 @@ after( () => {uGlobal(); jsdom()} )
 === JS-Dom innterText
 * change to use textContent
 * https://github.com/jsdom/jsdom/issues/1245
+
+=== JS-Dom iframe
 
 
 == End to End
