@@ -50,12 +50,19 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
    * https://github.com/airbnb/enzyme/blob/master/docs/guides/mocha.md
 
 
-
 == JS-Dom global
 * https://github.com/rstacruz/jsdom-global
 
 === JS-Dom custom url
 * https://bit.ly/2tQYMQn
+```
+import jsdom from 'jsdom-global'
+describe('Some Test', ()=>{
+let uGlobal;
+before( () => uGlobal = jsdom(null, {url: 'http://localhost'}))
+after( () => {uGlobal(); jsdom()} )
+});
+```
 
 === JS-Dom innterText
 * change to use textContent
