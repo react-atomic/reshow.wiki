@@ -51,18 +51,11 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 
 == JS-Dom global
 * https://github.com/rstacruz/jsdom-global
-```js
-import jsdom from 'jsdom-global'
-describe('Some Test', ()=>{
-let reset;
-beforeEach( () => {reset = jsdom(null, {runScripts: 'dangerously', resources: 'usable' }}))
-afterEach(() => {reset()});
-after( () => {jsdom()} )
-});
-```
+
 
 === JS-Dom custom url
 * https://bit.ly/2tQYMQn
+
 ```js
 import jsdom from 'jsdom-global'
 describe('Some Test', ()=>{
@@ -77,7 +70,15 @@ after( () => {uGlobal(); jsdom()} )
 * https://github.com/jsdom/jsdom/issues/1245
 
 === JS-Dom iframe
-
+```js
+import jsdom from 'jsdom-global'
+describe('Some Test', ()=>{
+let reset;
+beforeEach( () => {reset = jsdom(null, {runScripts: 'dangerously', resources: 'usable' }}))
+afterEach(() => {reset()});
+after( () => {jsdom()} )
+});
+```
 
 == End to End
 === puppeteer
