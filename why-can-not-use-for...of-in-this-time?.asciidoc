@@ -5,6 +5,8 @@ toc::[]
 == What is about it?
 Because bebel will transpiler code to "Symbol.iterator", it is not support on IE11.
 
+https://caniuse.com/#feat=mdn-javascript_builtins_symbol
+
 == babel for...of
 https://babeljs.io/docs/en/babel-plugin-transform-for-of
 
