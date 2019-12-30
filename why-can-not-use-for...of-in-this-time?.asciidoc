@@ -31,7 +31,7 @@ for (var _iterator = foo, _isArray = Array.isArray(_iterator), _i = 0, _iterator
 }
 ```
 
-=== better usage.
+== better usage.
 ```
 const keys = Object.keys;
 const myHash = {foo1:bar1, foo2:bar2};
