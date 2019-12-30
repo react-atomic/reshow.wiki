@@ -3,7 +3,7 @@
 toc::[]
 
 == What is about it?
-Because after bebel transpiler code to "Symbol.iterator", it is not support on IE11.
+Because bebel will transpiler code to "Symbol.iterator", it is not support on IE11.
 
 == babel for...of
 https://babeljs.io/docs/en/babel-plugin-transform-for-of
