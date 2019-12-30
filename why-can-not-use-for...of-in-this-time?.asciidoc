@@ -1,3 +1,7 @@
+:toc:
+:toc-placement!:
+toc::[]
+
 == What is about it?
 Because after bebel transpiler code to "Symbol.iterator", it is not support on IE11.
 
