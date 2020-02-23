@@ -75,9 +75,22 @@ after( () => {uGlobal(); jsdom()} )
 import jsdom from 'jsdom-global'
 describe('Some Test', ()=>{
 let reset;
-beforeEach( () => {reset = jsdom(null, {runScripts: 'dangerously', resources: 'usable' }}))
-afterEach(() => {reset()});
-after( () => {jsdom()} )
+
+  after(() => {
+    jsdom();
+  });
+
+  beforeEach(
+    () =>
+      (reset = jsdom(null, {runScripts: 'dangerously', resources: 'usable'})),
+  );
+
+  afterEach(done => {
+    reset();
+  });
+
+
+
 });
 ```
 
