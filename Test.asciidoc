@@ -94,7 +94,7 @@ let reset;
 
 ==== Iframe trigger onload event
 * Need use mount attachTo
-* [whole sample](https://github.com/react-atomic/react-atomic-organism/blob/master/packages/organism-react-iframe/ui/organisms/__tests__/IframeTest.js)
+* [whole sample](https://bit.ly/37XjM6e)
 
 ```js
     const el = document.createElement('div');
