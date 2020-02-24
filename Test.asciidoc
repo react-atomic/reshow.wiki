@@ -94,7 +94,7 @@ let reset;
 
 ==== Iframe trigger onload event
 * Need use mount attachTo
-* [whole sample](https://bit.ly/37XjM6e)
+* https://bit.ly/37XjM6e[whole sample]
 
 ```js
     const el = document.createElement('div');
