@@ -57,11 +57,16 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 * https://bit.ly/2tQYMQn
 
 ```js
-import jsdom from 'jsdom-global'
-describe('Some Test', ()=>{
-let uGlobal;
-before( () => {uGlobal = jsdom(null, {url: 'http://localhost'}}))
-after( () => {uGlobal(); jsdom()} )
+import jsdom from "jsdom-global";
+describe("Some Test", () => {
+  let uGlobal;
+  before(() => {
+    uGlobal = jsdom(null, { url: "http://localhost" });
+  });
+  after(() => {
+    uGlobal();
+    jsdom();
+  });
 });
 ```
 
