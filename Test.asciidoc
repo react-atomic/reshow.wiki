@@ -111,6 +111,7 @@ let reset;
 == End to End
 === puppeteer
 * https://github.com/GoogleChrome/puppeteer
+* https://www.checklyhq.com/docs/puppeteer-recorder/
 
 === karma
 * https://github.com/karma-runner/karma-chrome-launcher
