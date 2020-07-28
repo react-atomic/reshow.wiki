@@ -126,7 +126,8 @@ let reset;
 https://github.com/react-atomic/reshow/wiki/travis
 
 == prettier
-https://www.freecodecamp.org/news/dont-just-lint-your-code-fix-it-with-prettier/
+* https://www.freecodecamp.org/news/dont-just-lint-your-code-fix-it-with-prettier/
+* https://prettier.io/docs/en/options.html#arrow-function-parentheses
 
 == pre-commit
 * https://githooks.com/
