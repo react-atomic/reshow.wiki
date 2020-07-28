@@ -123,3 +123,6 @@ let reset;
 
 == travis
 https://github.com/react-atomic/reshow/wiki/travis
+
+== prettier
+https://www.freecodecamp.org/news/dont-just-lint-your-code-fix-it-with-prettier/
