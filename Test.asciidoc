@@ -65,7 +65,6 @@ describe("Some Test", () => {
   });
   after(() => {
     uGlobal();
-    jsdom();
   });
 });
 ```
