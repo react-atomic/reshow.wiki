@@ -23,7 +23,7 @@ https://github.com/airbnb/enzyme/blob/master/docs/guides/migration-from-2-to-3.m
 * https://mherman.org/blog/stubbing-http-requests-with-sinon/
 
 === sinon (spy function and sandbox example)
-https://github.com/react-atomic/react-atomic-organism/blob/master/packages/organism-react-animate/ui/organisms/__tests__/AnimateGroupTest.js
+https://bit.ly/3cJHI27
 
 == Chai
 * http://www.chaijs.com/api/bdd/
